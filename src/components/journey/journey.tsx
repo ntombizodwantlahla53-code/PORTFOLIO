@@ -30,7 +30,7 @@ const journey = [
 const certs = [
   "Microsoft Certified: Azure Fundamentals (AZ-900)",
   "Microsoft Certified: Azure Administrator Associate (AZ-104)",
-  "Microsoft Certified: Azure Developer Associate (AZ-305)",
+  "Microsoft Certified: Azure Infrastructure Solutions (AZ-305)",
 ];
 
 const languages = ["English", "Xhosa", "Zulu"];
