@@ -6,7 +6,7 @@ const me = {
   phone: "+27 63 579 2017",
   github: "https://github.com/ntombizodwantlahla53-code",
   linkedin: "https://www.linkedin.com/in/ntombizodwa-ntlahla-95a173254/",
-  location: "Pietermaritzburg, KwaZulu-Natal",
+  location: "South Africa",
   cv: "/cv.pdf",
 };
 
