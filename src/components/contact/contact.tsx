@@ -7,7 +7,7 @@ const me = {
   github: "https://github.com/ntombizodwantlahla53-code",
   linkedin: "https://www.linkedin.com/in/ntombizodwa-ntlahla-95a173254/",
   location: "South Africa",
-  cv: "/cv.pdf",
+  cv: "/RECENTCV.pdf",
 };
 
 
@@ -31,7 +31,7 @@ export const contact = () => {
 
         <div className={styles.actions}>
           <a href={`mailto:${me.email}`} className={styles.button}>Send me an email</a>
-          <a href={me.cv} download className={styles.ghost}>Download CV</a>
+          <a href={me.RECENTCV} download className={styles.ghost}>Download CV</a>
         </div>
       </div>
 
