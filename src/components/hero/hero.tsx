@@ -17,7 +17,7 @@ const me = {
 const roles = [
   "Junior Full Stack Developer",
   "React & TypeScript Developer",
-  "Business Analysis Graduate",
+  "ICT in Business Analysis Graduate",
   "Problem Solver",
 ];
 
