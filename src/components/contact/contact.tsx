@@ -31,7 +31,7 @@ export const contact = () => {
 
         <div className={styles.actions}>
           <a href={`mailto:${me.email}`} className={styles.button}>Send me an email</a>
-          <a href={me.RECENTCV} download className={styles.ghost}>Download CV</a>
+          <a href={me.cv} download className={styles.ghost}>Download CV</a>
         </div>
       </div>
 
