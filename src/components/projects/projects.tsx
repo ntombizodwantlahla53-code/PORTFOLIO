@@ -43,8 +43,8 @@ const projects = [
     github: gh + "/Shoppinglist2",
   },
   {
-    title: "MyTask",
-    text: "A task app built with TypeScript to practise state management.",
+    title: "LinkVault",
+    text: "A linkvault app built with TypeScript to practise state management.",
     tags: ["React", "TypeScript"],
     github: gh + "https://my-task2-phi.vercel.app/",
   },
