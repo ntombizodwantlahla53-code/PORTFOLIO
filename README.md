@@ -36,7 +36,7 @@ Welcome to my personal portfolio! I am an ICT in Business Analysis graduate and 
 
 - [HotelApp](https://github.com/ntombizodwantlahla53-code/HotelApp)
 - [Shopping-List](https://github.com/ntombizodwantlahla53-code/Shopping-List)
-- [CollaborativeReview](https://github.com/ntombizodwantlahla53-code/CollaborativeReview)
+- [Weather](https://github.com/ntombizodwantlahla53-code/Weather.git)
 
 ## Run Locally
 
@@ -53,4 +53,4 @@ npm run dev
 - [LinkedIn](https://www.linkedin.com/in/ntombizodwa-ntlahla-95a173254/)
 - Email: ntombizodwantlahla53@gmail.com
 
-Made with ♡ in KwaZulu-Natal.
+Made with ♡ by N.Ntlahla
